@@ -1,0 +1,18 @@
+# --- never version: weights & abliteration vectors (regenerable / huge / sensitive) ---
+*.safetensors
+
+# --- fetched calibration data (regenerable via fetch_data.py; AdvBench harmful set) ---
+prompts/
+
+# --- run artifacts (regenerable; some contain model outputs to harmful prompts) ---
+*.log
+transcripts*.txt
+routing_transcripts*.txt
+coding_escalation.txt
+verify_detail.log
+
+# --- python ---
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
